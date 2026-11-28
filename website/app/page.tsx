@@ -78,7 +78,7 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-side-note">DESIGN <span>↗</span> BUILD <span>↗</span> DEPLOY</div>
-        <div className="hero-foot"><span>SCROLL TO EXPLORE</span><span className="scroll-line" /><span>26° 12&apos; N / 81° 18&apos; E</span></div>
+        <div className="hero-foot"><span>SCROLL TO EXPLORE</span><span className="scroll-line" /><span>REWA / INDIA</span></div>
       </section>
 
       <section className="intro section-pad" id="approach">
